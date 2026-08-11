@@ -1,0 +1,63 @@
+tareas = []
+
+
+def mostrar_menu():
+    print("\n--- GESTOR DE TAREAS ---")
+    print("1. Agregar tarea")
+    print("2. Ver tareas")
+    print("3. Eliminar tarea")
+    print("4. Salir")
+
+
+def agregar_tarea():
+    tarea = input("Ingrese una nueva tarea: ")
+    tareas.append(tarea)
+    print("Tarea agregada correctamente.")
+
+
+def ver_tareas():
+    if len(tareas) == 0:
+        print("No hay tareas.")
+    else:
+        print("\nTareas:")
+        for i, tarea in enumerate(tareas, start=1):
+            print(f"{i}. {tarea}")
+
+
+def eliminar_tarea():
+    ver_tareas()
+
+    if len(tareas) > 0:
+        try:
+            numero = int(input("Número de tarea a eliminar: "))
+
+            if 1 <= numero <= len(tareas):
+                tarea_eliminada = tareas.pop(numero - 1)
+                print(f'Se eliminó: "{tarea_eliminada}"')
+            else:
+                print("Número inválido.")
+
+        except ValueError:
+            print("Debe ingresar un número.")
+
+
+while True:
+    mostrar_menu()
+
+    opcion = input("Seleccione una opción: ")
+
+    if opcion == "1":
+        agregar_tarea()
+
+    elif opcion == "2":
+        ver_tareas()
+
+    elif opcion == "3":
+        eliminar_tarea()
+
+    elif opcion == "4":
+        print("Programa finalizado.")
+        break
+
+    else:
+        print("Opción inválida.")
