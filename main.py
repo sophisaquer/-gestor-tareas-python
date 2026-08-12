@@ -1,3 +1,5 @@
+"""Gestor de tareas simple desarrollado en Python."""
+
 tareas = []
 
 
