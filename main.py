@@ -21,7 +21,7 @@ def agregar_tarea():
     tarea = input("Ingrese una tarea nueva: ").strip()
 
     if tarea == "":
-        print("La tarea no puede estar vacía.")
+        print("La tarea no debe estar vacía.")
         return
 
     tareas.append(tarea)
