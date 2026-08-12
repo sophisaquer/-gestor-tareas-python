@@ -1,1 +1,2 @@
 Corrección realizada en la rama hotfix.
+Se verificó el funcionamiento del programa.
