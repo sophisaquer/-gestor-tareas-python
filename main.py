@@ -40,7 +40,7 @@ def eliminar_tarea():
                 print("Número inválido.")
 
         except ValueError:
-            print("Debe ingresar un número.")
+            print("Tiene que ingresar un número.")
 
 
 while True:
