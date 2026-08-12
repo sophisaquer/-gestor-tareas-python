@@ -9,7 +9,7 @@ def mostrar_menu():
     print("2. Ver tareas")
     print("3. Eliminar tarea")
     print("4. Salir")
-
+print("========================")
 
 def agregar_tarea():
     tarea = input("Ingrese una nueva tarea: ")
