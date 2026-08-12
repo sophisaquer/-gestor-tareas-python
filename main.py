@@ -12,7 +12,7 @@ def cargar_tareas():
 tareas = cargar_tareas()
 
 def mostrar_menu():
-    print("\nGESTOR DE TAREAS")
+    print("\n=== GESTOR DE TAREAS ===")
     print("1. Agregar tarea")
     print("2. Ver tareas")
     print("3. Eliminar tarea")
