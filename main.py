@@ -12,10 +12,14 @@ def mostrar_menu():
 print("========================")
 
 def agregar_tarea():
-    tarea = input("Ingrese una nueva tarea: ")
+    tarea = input("Ingrese una nueva tarea: ").strip()
+
+    if tarea == "":
+        print("La tarea no puede estar vacía.")
+        return
+
     tareas.append(tarea)
     print("Tarea agregada correctamente.")
-
 
 def ver_tareas():
     if len(tareas) == 0:
