@@ -1,6 +1,13 @@
 """Gestor de tareas simple desarrollado en Python."""
 
-tareas = []
+def cargar_tareas():
+    try:
+        with open("tareas.txt", "r", encoding="utf-8") as archivo:
+            return [linea.strip() for linea in archivo if linea.strip()]
+
+    except FileNotFoundError:
+        return []
+
 
 
 def mostrar_menu():
