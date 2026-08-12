@@ -25,7 +25,7 @@ def ver_tareas():
     if len(tareas) == 0:
         print("No hay tareas.")
     else:
-        print("\nTareas:")
+        print(f"\nTareas ({len(tareas)}):")
         for i, tarea in enumerate(tareas, start=1):
             print(f"{i}. {tarea}")
 
