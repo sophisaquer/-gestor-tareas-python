@@ -8,7 +8,7 @@ def cargar_tareas():
     except FileNotFoundError:
         return []
 
-
+tareas = cargar_tareas()
 
 def mostrar_menu():
     print("\nGESTOR DE TAREAS")
