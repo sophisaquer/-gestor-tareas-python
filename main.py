@@ -4,7 +4,7 @@ tareas = []
 
 
 def mostrar_menu():
-    print("\n--- GESTOR DE TAREAS ---")
+    print("\nGESTOR DE TAREAS")
     print("1. Agregar tarea")
     print("2. Ver tareas")
     print("3. Eliminar tarea")
