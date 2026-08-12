@@ -29,7 +29,7 @@ def agregar_tarea():
 
 def ver_tareas():
     if len(tareas) == 0:
-        print("No hay tareas.")
+        print("No se encuentran tareas.")
     else:
         print(f"\nTareas ({len(tareas)}):")
         for i, tarea in enumerate(tareas, start=1):
