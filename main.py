@@ -62,7 +62,7 @@ while True:
         eliminar_tarea()
 
     elif opcion == "4":
-        print("Programa finalizado.")
+        print("Programa terminado.")
         break
 
     else:
