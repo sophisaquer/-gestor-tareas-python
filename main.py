@@ -18,7 +18,7 @@ def mostrar_menu():
     print("4. Salir")
 
 def agregar_tarea():
-    tarea = input("Ingrese una nueva tarea: ").strip()
+    tarea = input("Ingrese una tarea nueva: ").strip()
 
     if tarea == "":
         print("La tarea no puede estar vacía.")
