@@ -1,4 +1,5 @@
 """Gestor de tareas simple desarrollado en Python."""
+# Versión de desarrollo
 
 def cargar_tareas():
     try:
